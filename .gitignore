@@ -1,0 +1,3 @@
+# Generated figures
+reports/figures/*.png
+!reports/figures/btc_gan_anomalies.png
